@@ -1,0 +1,22 @@
+{
+  "appId": "9ca0dabb-f27b-4ef3-92ca-4891748524c7",
+  "appDisplayName": "CustomerConnectionv2",
+  "description": null,
+  "environmentId": "195bf5b2-cd53-4fbc-bc74-c9b163293b86",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {
+    "2569661c-747a-492c-857f-1b552b4b90c1": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+      "displayName": "Microsoft Dataverse",
+      "dataSources": [
+        "commondataserviceforapps"
+      ],
+      "authenticationType": "Oauth",
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {}
+}
